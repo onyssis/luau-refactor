@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luau Refactor"
+  short_description: "Check, refactor and verify Luau without a browser"
+  default_prompt: "Use $luau-refactor to improve my Luau code and verify the changes."
